@@ -1,0 +1,18 @@
+# Build artifacts
+node_modules/
+*.tsbuildinfo
+
+# Local scratch
+.tmp/
+tmp/
+*.log
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python caches (the test scripts run under bun, but editors may still add these)
+__pycache__/
+*.pyc
