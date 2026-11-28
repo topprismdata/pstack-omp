@@ -2,7 +2,7 @@
 
 Lauren Tan's pstack methodology, ported to omp. Upstream pstack is MIT-licensed
 and vendored from https://github.com/cursor/plugins/tree/main/pstack (upstream
-LICENSE in `~/.omp/agent/pstack-LICENSE`).
+LICENSE in `upstream/pstack/LICENSE`; this port's own LICENSE at the repo root).
 
 ## What is installed
 
